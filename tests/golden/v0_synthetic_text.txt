@@ -1,0 +1,8 @@
+[PASS] G2 must-have coverage: 5/5 = 100% (need >= 80%)
+[PASS] G2 top keywords in >= 2 places: all top keywords appear in at least 2 lines
+[PASS] G2 keyword stuffing (> 5 lines): none
+[PASS] G1 unsupported claims (GAP terms present): no GAP term appears
+[PASS] G4 banned language: 0 hits
+[PASS] G7 date format (Mon YYYY only): only 'Mon YYYY' style
+[PASS] G7 date range style: ok
+RESULT: PASS (0 fail, 0 warn)

@@ -1,0 +1,32 @@
+{
+  "cv_language": "de",
+  "checks": {
+    "links": ["mailto:", "linkedin.com"],
+    "phone": "required",
+    "min_font": 9,
+    "margin": 28,
+    "date_style": "mm/yyyy",
+    "section_order": ["summary", "experience", "education", "certifications", "projects", ["skills", "languages"]]
+  },
+  "template": {
+    "title": "Modern German CV template (tailor-cv preview)",
+    "font": "Helvetica (Arial-like, sans-serif)",
+    "page": "A4",
+    "headings": ["Profil", "Berufserfahrung", "Ausbildung", "Weiterbildung", "Projekte", "Kenntnisse", "Interessen"],
+    "optional_sections": ["Profil", "Weiterbildung", "Projekte", "Interessen"],
+    "optional_slots": ["photo", "birth", "nationality", "signature"],
+    "english": {
+      "Profil": "Profile",
+      "Berufserfahrung": "Work Experience",
+      "Ausbildung": "Education",
+      "Weiterbildung": "Certifications",
+      "Projekte": "Projects",
+      "Kenntnisse": "Skills",
+      "Interessen": "Interests",
+      "IT-Kenntnisse": "IT skills",
+      "Sprachen": "Languages",
+      "Methoden": "Methods",
+      "heute": "Present"
+    }
+  }
+}

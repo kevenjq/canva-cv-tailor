@@ -1,0 +1,6 @@
+{
+  "must_have": ["Java", ["React", "React.js"], "PostgreSQL", ["REST API", "REST APIs", "RESTful"]],
+  "nice_to_have": ["Jira", "Python"],
+  "top": ["Java", "React", ["REST API", "REST APIs"]],
+  "gaps": ["Kubernetes", "Spring Boot"]
+}

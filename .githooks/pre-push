@@ -1,0 +1,9 @@
+#!/bin/sh
+# Blocks a push when the privacy scan finds personal data (files, history, commit emails).
+root=$(git rev-parse --show-toplevel)
+py="$root/.venv/bin/python"
+[ -x "$py" ] || py=python3
+"$py" -I "$root/tools/privacy_scan.py" --root "$root" --all-history --deny "${CV_TAILOR_DENY:-$HOME/.config/canva-cv-tailor/deny.txt}" || {
+  echo "pre-push: privacy scan failed; push blocked. Fix the findings above." >&2
+  exit 1
+}

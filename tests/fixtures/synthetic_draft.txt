@@ -1,0 +1,16 @@
+Alex Example
+Junior Full-Stack Developer · Java · React · PostgreSQL
++44 20 7946 0958 · alex.example@example.com · London, United Kingdom
+Summary
+Junior full-stack developer building React and Java features on PostgreSQL since Sep 2024
+Technical Skills
+Languages: Java, TypeScript, JavaScript, SQL
+Backend and Data: REST APIs, PostgreSQL, API integrations
+Tools and Practices: Docker, CI, Git, Jira
+Work Experience
+Junior Full Stack Developer, Example Systems Ltd
+Sep 2024 – Present
+Build React components and Java REST API endpoints backed by PostgreSQL
+Run services locally in Docker and ship changes through CI and code review
+Education
+B.Sc. Computer Science, Example University · Sep 2021 – Jun 2024

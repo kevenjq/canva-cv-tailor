@@ -1,0 +1,10 @@
+{
+  "name": "canva-cv-tailor",
+  "version": "0.2.0",
+  "description": "Tailor a one-page CV to each job posting as a new page in your own Canva design, using only facts from your profile, with scripted ATS and quality checks.",
+  "author": { "name": "Keven Quevedo", "url": "https://github.com/kevenjq" },
+  "homepage": "https://github.com/kevenjq/canva-cv-tailor",
+  "repository": "https://github.com/kevenjq/canva-cv-tailor",
+  "license": "MIT",
+  "keywords": ["cv", "resume", "canva", "ats", "job-application", "skill"]
+}

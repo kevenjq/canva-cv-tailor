@@ -1,0 +1,11 @@
+{
+  "name": "canva-cv-tailor",
+  "owner": { "name": "Keven Quevedo", "url": "https://github.com/kevenjq" },
+  "plugins": [
+    {
+      "name": "canva-cv-tailor",
+      "source": "./",
+      "description": "Tailor a one-page CV to each job posting as a new page in your own Canva design, with scripted ATS and quality checks."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# private CV workspace files (only at the repo root; templates under skills/ are fine)
+/profile.md
+/cv-tailor.json
+/canva-layout.md
+/applications.md
+/jobs/
+
+# local test data and build output
+tests/local/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# editor and OS junk
+.DS_Store
+.claude/settings.local.json
+.claude/task*/
+
+# PDFs and images only where they are meant to be published (after redaction)
+*.pdf
+*.png
+*.jpg
+!docs/assets/**
+# the design templates users import into Canva (fictional data, built by tools/build_templates.py)
+!skills/tailor-cv/templates/designs/*/template.pdf
+
+# private whats-missing reports, if a workspace is ever opened inside the repo
+/reports/

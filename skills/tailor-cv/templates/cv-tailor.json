@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "full_name": "Alex Example",
+  "design_id": "",
+  "template_page": 1,
+  "template_page_id": "",
+  "file_name": "{First}_{Last}_{Role}_{Company}.pdf",
+  "english": "en-GB",
+  "cv_language": "en",
+  "seniority_cap": "junior",
+  "python": "python3",
+  "checks": {
+    "links": ["mailto:", "linkedin.com"],
+    "phone": "required",
+    "min_font": 9,
+    "margin": 28,
+    "section_order": ["summary", "skills", "experience", "projects", ["education", "certifications", "languages"]]
+  }
+}
