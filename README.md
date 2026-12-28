@@ -185,3 +185,5 @@ Contributions welcome: [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 MIT © Keven Quevedo
+
+Not affiliated with or endorsed by Canva, Anthropic or Harvard. Their names are used here only to say what this skill works with.
